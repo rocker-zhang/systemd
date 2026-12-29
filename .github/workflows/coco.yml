@@ -12,6 +12,7 @@ on:
   pull_request:
     branches:
       - main
+      - ci-base
     paths:
       - "src/basic/confidential-virt.*"
       - "src/fundamental/confidential-virt.h"

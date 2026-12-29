@@ -10,6 +10,7 @@ on:
   pull_request:
     branches:
       - main
+      - ci-base
     paths:
       - .github/workflows/coverage.yml
       - test/integration-tests/integration-test-wrapper.py

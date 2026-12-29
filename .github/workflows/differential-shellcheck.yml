@@ -27,6 +27,7 @@ on:
       - '!po/**'
     branches:
       - main
+      - ci-base
   pull_request_target:
     types: [closed]
 
